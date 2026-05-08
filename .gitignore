@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+
+# --- Données lourdes ---
+data/
+!data/validation/cnn_refit_validation_dataset.csv
+
+*.joblib
+*.pth
+*.pt
+*.wav
+*.mp3
+*.zip
+dist/
+build/
+
+# --- Modèles ---
+models/
+
+# --- VS Code ---
+.vscode/
+
+# --- Système ---
+.DS_Store
+Thumbs.db
+
